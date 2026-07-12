@@ -1,0 +1,27 @@
+{
+  "name": "webdev",
+  "version": "1.0.0",
+  "description": "first init",
+  "keywords": [
+    "server",
+    "backend"
+  ],
+  "homepage": "https://github.com/AbhayCodes01/WEBDEV#readme",
+  "bugs": {
+    "url": "https://github.com/AbhayCodes01/WEBDEV/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbhayCodes01/WEBDEV.git"
+  },
+  "license": "ISC",
+  "author": "Abhay",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
